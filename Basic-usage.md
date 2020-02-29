@@ -1,6 +1,6 @@
 ### Importing the library
 
-You can either download Supercharge.js and host it yourself or use jsdelivr and github as CDN to host it for you. Simply add this line to your HTML document before the </body> tag.
+You can either download Supercharge.js and host it yourself or use jsdelivr and github as CDN to host it for you. Simply add this line to your HTML document before the ```</body>``` tag.
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/pointermess/Supercharge.js@v0.1/src/Supercharge.js"></script>
