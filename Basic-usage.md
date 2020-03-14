@@ -34,7 +34,11 @@ Before our application appear on the site, we have to mount it first. Supercharg
 ```js
 // mounting the application
 app.mount(document.body);
+```
 
+You can also unmount your application / element.
+
+```js
 // unmounting the application
 app.unmount();
 ```
